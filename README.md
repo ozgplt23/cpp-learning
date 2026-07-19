@@ -2,13 +2,19 @@
 
 This repository contains my C++ learning journey.
 
-## Topics
-- Variables
-- Loops
-- Functions
-- Arrays
-- Pointers
-- Object-Oriented Programming
+## Completed Projects
+
+- Student Card ✅
+
+## Upcoming Projects
+
+- Calculator
+- ATM Simulation
+- Grade Calculator
+- Library System
+- Bank Account
+- Employee Management
 
 ## Goal
-Become a better software engineer through consistent practice.
+
+Improve my C++ skills by building projects consistently.
